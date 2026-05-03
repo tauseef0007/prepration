@@ -4,8 +4,8 @@ export default function Header({ onLogoClick, onHamburger }) {
       <div className="header-logo" onClick={onLogoClick}>
         <div className="logo-icon">⚙️</div>
         <div>
-          <div className="logo-text">DEVOPS GUIDE</div>
-          <div className="logo-sub">Interview Preparation</div>
+          <div className="logo-text">Mohammad Tauseef Khan</div>
+          <div className="logo-sub">DevSecOps Engineer</div>
         </div>
       </div>
 
